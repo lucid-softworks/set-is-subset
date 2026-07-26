@@ -1,6 +1,6 @@
 {
   "name": "@lucid-softworks/set-is-subset",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Test whether every value in one set belongs to another.",
   "keywords": [
     "is",
